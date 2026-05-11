@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Staff Frameset</title>
+</head>
+<!-- Chia cột: cột trái 160 pixel, cột phải chiếm phần còn lại (*) -->
+<frameset cols="160, *">
+    <!-- Frame bên trái chứa menu ảnh -->
+    <frame src="StaffMenu.html" name="staff_list_frame" frameborder="1">
+    
+    <!-- Frame bên phải chứa chi tiết nhân viên -->
+    <!-- Quan trọng: name="staff_frame" để link bên trái tìm thấy -->
+    <frame src="Staff_Bester.html" name="staff_frame" frameborder="1">
+</frameset>
+
+<noframes>
+    <body>Trình duyệt của bạn không hỗ trợ frameset.</body>
+</noframes>
+</html>
